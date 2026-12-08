@@ -1,0 +1,17 @@
+# --- 构建产物 ---
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.apk
+*.aab
+
+# --- 上游 Web 工程（submodule 目录内容由自身仓库管理）---
+# magic-english-buddy 作为 submodule 提交
+
+# --- 通用 ---
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
